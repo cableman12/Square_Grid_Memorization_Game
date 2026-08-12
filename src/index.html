@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+
+        <!-- Makes the page resize correctly on phones and tablets -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title> SQUARE MEMORY GAME 11111</title>
+        <!-- Connect the CSS file -->
+        <link rel="stylesheet" href="styles.css">
+
+        <!-- Connects this page to the JavaScript file. "defer" waits until the HTML has been loaded 
+        before running JavaScript.-->
+        <script src="script.js"></script>
+
+    </head>
+    <body>
+        <main class="game-container">
+            <h1> SQUARE MEMORY GAME 22222</h1>
+
+            <p id="Status_Message" aria-live="polite">
+                Press START GAME to begin
+            </p>
+
+            <section class="game-stats" aria-label="game Statistics">
+                <p>
+                    Round:
+                    <span id="round-value"> 0  </span>
+                </p>
+                <p>
+                    Score:
+                    <span id="score-value"> 0 </span>
+                </p>
+            </section>
+
+            <!-- JavaScript is used to create the square grid -->
+            <div 
+                id="game-board"
+                class="game-board"
+                aria-label="Memory game board"
+            > </div>
+
+            <div class="game-controls">
+                <button id="start-button" class="start-button" type="button">
+                    START GAME
+                </button>
+
+                <button id="reset-button" class="reset-button" type="button">
+                    RESET GAME
+                </button>
+            </div>
+        </main>
+    </body>
+</html>
